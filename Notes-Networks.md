@@ -39,5 +39,9 @@ En este nivel existen dos protocolos el TCP permite la retransmisión de datos p
 
 UDP es mas rápido que TCP pero se considera un protocolo no confiable pero esto no suena tan mal como parece.
 
+## CAPA DE APLICACIÓN.
+
+Gestiona los datos después de pasar por la capa de transferencia. El protocolo es HTTP (el más común). Es aquí donde funcionan los programas de computadora hay otros como FTP para transferencia de archivos o IMAP usada en correo electrónico o BitTorrent para compartir archivos o Skype para comunicación.
+
 
 
