@@ -20,5 +20,18 @@ Casi todo el tiempo la aplicación de Java se comunica con la capa de aplicació
 La capa host network es el medio de transmisión como el cable o ondas.En general esta capa no concierne mucho al programador ejemplo si se sabe que el usuario posee Internet de alta velocidad o baja, esto podría influir en la forma en como se aborda el problema.
 
 ## CAPA INTERNET
-Posee un protocolo que define como se fragmentan los datos en paquetes y como se direccionan los datos a través de la red. IP es el protocolo mas usado en el mundo y es el único que Java entiende.
+Posee un protocolo que define como se fragmentan los datos en paquetes y como se direccionan los datos a través de la red. 
+
+IP es el protocolo más usado en el mundo y es el único que Java entiende. IP actualmente se descompone en dos protocolos 
+IPv4 y IPv6 el primero usa direcciones de 32 bits y el segundo de 128 bits. Esto implica que IPv6 permite mucho más espacio en internet.
+
+* Total de espacio IPv4: 4,294,967,296 direcciones.
+* Total de espacio IPv6: 340,282,366,920,938,463,463,374,607,431,768,211,456 direcciones.
+
+Es esta capa la que permite la comunicación entre host es decir permite la comunicación entre redes heterogéneas.
+
+## CAPA DE TRANSPORTE
+http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-diferencia
+
+
 
