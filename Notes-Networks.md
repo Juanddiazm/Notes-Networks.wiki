@@ -13,6 +13,7 @@ En la actualidad los datos que transitan por las redes se organizan en paquetes 
 
 ## ELEMENTOS DE UNA RED DE COMUNICACIONES
 
+Se compone de elementos físicos y lógicos, físicos como nodos y enlaces y lógicos como el control y administracion de la red y el software básico de comunicaciones.
 ## SISTEMA DE CAPAS
 
 El sistema de red se divide en capas para evitar que el desarrollador de aplicaciones tenga la vida más fácil, cada capa se comunica con la superior y con la inferior solamente.
