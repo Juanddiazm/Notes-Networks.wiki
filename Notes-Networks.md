@@ -59,3 +59,8 @@ Cuando se programa lo ideal es generar direcciones IP diferentes cada vez que se
 El protocolo de configuración dinámica de host (DHCP, Dynamic Host Configuration Protocol) es un estándar TCP/IP diseñado para simplificar la administración de la configuración IP de los equipos de nuestra red.
 
 http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.html
+
+## PUERTOS
+Dado que las computadoras actuales hacen muchas cosas al tiempo se requiere el concepto de puerto de red, se usan para organizar las diferentes solicitudes o tráfico en red. Cada computadora con una dirección IP tiene 65.535 puertos. Por ejemplo, HTTP, el protocolo subyacente de la Web, comúnmente usa el puerto 80.
+
+Algunos puertos son dedicados para ciertos protocolos de la capa de aplicación.
