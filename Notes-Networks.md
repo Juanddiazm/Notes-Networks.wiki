@@ -1,5 +1,6 @@
 # Notas de curso
 
+## Introducción 
 En Java es más sencillo realizar aplicación web. Es mas simple manejar la parte de red como servidores web y clientes.
  
 “La red de redes es una colección de computadoras y otros dispositivos que pueden enviar y recibir datos entre ellos más o menos en tiempo real” (Harold, 2013).
