@@ -35,5 +35,9 @@ http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-
 
 Esta capa se encarga de que los paquetes de datos lleguen en el orden en que se enviaron y que los paquetes no se dañen o se pierdan. Sí hay perdida de información la capa puede solicitar reenvió de información.
 
+En este nivel existen dos protocolos el TCP permite la retransmisión de datos perdidos o dañados y la entrega de paquetes en el orden en que fueron enviados y el UDP detecta paquetes dañados, pero no garantiza que los paquetes se lleguen en el orden correcto.
+
+UDP es mas rápido que TCP pero se considera un protocolo no confiable pero esto no suena tan mal como parece.
+
 
 
