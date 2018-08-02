@@ -33,5 +33,7 @@ Es esta capa la que permite la comunicación entre host es decir permite la comu
 ## CAPA DE TRANSPORTE
 http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-diferencia
 
+Esta capa se encarga de que los paquetes de datos lleguen en el orden en que se enviaron y que los paquetes no se dañen o se pierdan. Sí hay perdida de información la capa puede solicitar reenvió de información.
+
 
 
