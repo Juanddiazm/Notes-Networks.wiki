@@ -1,6 +1,6 @@
 # Notas de curso
 
-## Introducción 
+## INTRODUCCIÓN
 En Java es más sencillo realizar aplicación web. Es mas simple manejar la parte de red como servidores web y clientes.
  
 “La red de redes es una colección de computadoras y otros dispositivos que pueden enviar y recibir datos entre ellos más o menos en tiempo real” (Harold, 2013).
@@ -66,7 +66,7 @@ Algunos puertos son dedicados para ciertos protocolos de la capa de aplicación.
 ## INTERNET
 Internet es una red basada en IP que conecta a muchos países del mundo, cada computadora tiene al menos una dirección IP y esta es una de las reglas que debe respetar esta red, no pueden haber host con la misma dirección IP. 
 
-## Bibliografía
+## BIBLIOGRAFÍA
 Harold, E. R. (2013). Java Network Programming. O’Reilly Media.
 http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-diferencia
 http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.html
