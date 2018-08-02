@@ -1,0 +1,15 @@
+# Notas de curso
+
+En Java es más sencillo realizar aplicación web. Es mas simple manejar la parte de red como servidores web y clientes.
+ 
+“La red de redes es una colección de computadoras y otros dispositivos que pueden enviar y recibir datos entre ellos más o menos en tiempo real” (Harold, 2013).
+
+La red se compone de nodos y estos nodos en general son computadoras, (aunque hay otros artefactos que también lo pueden ser). Host es un “nodo” que es una computadora. Cada nodo posee una dirección.
+
+En la actualidad los datos que transitan por las redes se organizan en paquetes y estos saben a dónde ir. El que define esto y como se envían en que formato etc. es el protocolo que define las reglas de juego. El HTTP define como se comunican los servidores y navegadores.
+
+El sistema de red se divide en capas para evitar que el desarrollador de aplicaciones tenga la vida más fácil, cada capa se comunica con la superior y con la inferior solamente.
+
+El sistema de cuatro capas TCP/IP se compone de capa de internet, transporte, aplicación y host.
+
+Casi todo el tiempo la aplicación de Java se comunica con la capa de aplicación, las demás capas están casi siempre ocultas al programador ese es el punto del modelo de capas.
