@@ -20,5 +20,5 @@ Casi todo el tiempo la aplicación de Java se comunica con la capa de aplicació
 La capa host network es el medio de transmisión como el cable o ondas.En general esta capa no concierne mucho al programador ejemplo si se sabe que el usuario posee Internet de alta velocidad o baja, esto podría influir en la forma en como se aborda el problema.
 
 ## CAPA INTERNET
-Posee un protocolo que define como se fragmentan los datos en paquetes y como se direccionan los datos a través de la red
+Posee un protocolo que define como se fragmentan los datos en paquetes y como se direccionan los datos a través de la red. IP es el protocolo mas usado en el mundo y es el único que Java entiende.
 
