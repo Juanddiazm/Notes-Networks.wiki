@@ -50,4 +50,5 @@ IP se desarrolló en medio de la guerra fría, dadas las necesidades que tenían
 TCP requiere mayor uso de recursos por ello si no es tan relevante el hecho de que se pierdan algunos paquetes o que lleguen en el orden correcto se puede hacer uso de UDP dado que es más rápido. Un ejemplo de esto podría ser reproducción de audio o video (la pérdida o desincronización no afectan mucho la calidad en estos casos).
 
 ## DIRECCIONES DE IP Y NOMBRES DE DOMINIO.
-Hay un poco más de cuatro mil millones de direcciones IP posibles hoy en día ya hacen falta direcciones IP es porque que hay un rápido tránsito a IPv6.
+
+Hay un poco más de cuatro mil millones de direcciones IP posibles, hoy en día ya hacen falta direcciones IP es por esto que hay un rápido tránsito a IPv6.
