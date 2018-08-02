@@ -13,3 +13,5 @@ El sistema de red se divide en capas para evitar que el desarrollador de aplicac
 El sistema de cuatro capas TCP/IP se compone de capa de internet, transporte, aplicación y host.
 
 Casi todo el tiempo la aplicación de Java se comunica con la capa de aplicación, las demás capas están casi siempre ocultas al programador ese es el punto del modelo de capas.
+
+La capa host network es el medio de transmisión como el cable o ondas.En general esta capa no concierne mucho al programador ejemplo si se sabe que el usuario posee Internet de alta velocidad o baja, esto podría influir en la forma en como se aborda el problema.
