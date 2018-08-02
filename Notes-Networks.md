@@ -5,9 +5,13 @@ En Java es más sencillo realizar aplicación web. Es mas simple manejar la part
  
 “La red de redes es una colección de computadoras y otros dispositivos que pueden enviar y recibir datos entre ellos más o menos en tiempo real” (Harold, 2013).
 
+"Sistema de comunicación que permite el intercambio de información entre un conjunto de dispositivos autonomos geográficamente dispersos, sobre una base de tiempos total o parcial"(Arboleda, 2012).
+
 La red se compone de nodos y estos nodos en general son computadoras, (aunque hay otros artefactos que también lo pueden ser). Host es un “nodo” que es una computadora. Cada nodo posee una dirección.
 
 En la actualidad los datos que transitan por las redes se organizan en paquetes y estos saben a dónde ir. El que define esto y como se envían en que formato etc. es el protocolo que define las reglas de juego. El HTTP define como se comunican los servidores y navegadores.
+
+## ELEMENTOS DE UNA RED DE COMUNICACIONES
 
 ## SISTEMA DE CAPAS
 
