@@ -8,10 +8,17 @@ La red se compone de nodos y estos nodos en general son computadoras, (aunque ha
 
 En la actualidad los datos que transitan por las redes se organizan en paquetes y estos saben a dónde ir. El que define esto y como se envían en que formato etc. es el protocolo que define las reglas de juego. El HTTP define como se comunican los servidores y navegadores.
 
+## SISTEMA DE CAPAS
+
 El sistema de red se divide en capas para evitar que el desarrollador de aplicaciones tenga la vida más fácil, cada capa se comunica con la superior y con la inferior solamente.
 
 El sistema de cuatro capas TCP/IP se compone de capa de internet, transporte, aplicación y host.
 
 Casi todo el tiempo la aplicación de Java se comunica con la capa de aplicación, las demás capas están casi siempre ocultas al programador ese es el punto del modelo de capas.
 
+## CAPA HOST NETWORK 
 La capa host network es el medio de transmisión como el cable o ondas.En general esta capa no concierne mucho al programador ejemplo si se sabe que el usuario posee Internet de alta velocidad o baja, esto podría influir en la forma en como se aborda el problema.
+
+## CAPA INTERNET
+
+
