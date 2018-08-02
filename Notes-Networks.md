@@ -57,3 +57,5 @@ Las direcciones IP se “traducen” a URL que los humanos recordamos mejor.
 Cuando se programa lo ideal es generar direcciones IP diferentes cada vez que se inician las aplicaciones.
 
 El protocolo de configuración dinámica de host (DHCP, Dynamic Host Configuration Protocol) es un estándar TCP/IP diseñado para simplificar la administración de la configuración IP de los equipos de nuestra red.
+
+http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.html
