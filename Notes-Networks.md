@@ -65,5 +65,5 @@ Dado que las computadoras actuales hacen muchas cosas al tiempo se requiere el c
 
 Algunos puertos son dedicados para ciertos protocolos de la capa de aplicación.
 
-INTERNET
+## INTERNET
 Internet es una red basada en IP que conecta a muchos países del mundo, cada computadora tiene al menos una dirección IP y esta es una de las reglas que debe respetar esta red, no pueden haber host con la misma dirección IP. 
