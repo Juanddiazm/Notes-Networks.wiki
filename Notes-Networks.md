@@ -64,3 +64,6 @@ http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.ht
 Dado que las computadoras actuales hacen muchas cosas al tiempo se requiere el concepto de puerto de red, se usan para organizar las diferentes solicitudes o tráfico en red. Cada computadora con una dirección IP tiene 65.535 puertos. Por ejemplo, HTTP, el protocolo subyacente de la Web, comúnmente usa el puerto 80.
 
 Algunos puertos son dedicados para ciertos protocolos de la capa de aplicación.
+
+INTERNET
+Internet es una red basada en IP que conecta a muchos países del mundo, cada computadora tiene al menos una dirección IP y esta es una de las reglas que debe respetar esta red, no pueden haber host con la misma dirección IP. 
