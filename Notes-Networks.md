@@ -31,7 +31,6 @@ IPv4 y IPv6 el primero usa direcciones de 32 bits y el segundo de 128 bits. Esto
 Es esta capa la que permite la comunicación entre host es decir permite la comunicación entre redes heterogéneas.
 
 ## CAPA DE TRANSPORTE
-http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-diferencia
 
 Esta capa se encarga de que los paquetes de datos lleguen en el orden en que se enviaron y que los paquetes no se dañen o se pierdan. Sí hay perdida de información la capa puede solicitar reenvió de información.
 
@@ -58,8 +57,6 @@ Cuando se programa lo ideal es generar direcciones IP diferentes cada vez que se
 
 El protocolo de configuración dinámica de host (DHCP, Dynamic Host Configuration Protocol) es un estándar TCP/IP diseñado para simplificar la administración de la configuración IP de los equipos de nuestra red.
 
-http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.html
-
 ## PUERTOS
 Dado que las computadoras actuales hacen muchas cosas al tiempo se requiere el concepto de puerto de red, se usan para organizar las diferentes solicitudes o tráfico en red. Cada computadora con una dirección IP tiene 65.535 puertos. Por ejemplo, HTTP, el protocolo subyacente de la Web, comúnmente usa el puerto 80.
 
@@ -67,3 +64,9 @@ Algunos puertos son dedicados para ciertos protocolos de la capa de aplicación.
 
 ## INTERNET
 Internet es una red basada en IP que conecta a muchos países del mundo, cada computadora tiene al menos una dirección IP y esta es una de las reglas que debe respetar esta red, no pueden haber host con la misma dirección IP. 
+
+Bibliografía
+Harold, E. R. (2013). Java Network Programming. O’Reilly Media.
+http://ipv6.mx/index.php/component/content/article/189-ipv4-vs-ipv6-icual-es-la-diferencia
+http://www.ite.educacion.es/formacion/materiales/85/cd/linux/m2/servidor_dhcp.html
+
