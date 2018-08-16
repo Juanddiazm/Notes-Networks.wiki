@@ -15,5 +15,8 @@ La clase InetAddress en Java permite trabajar con direcciones IP y con DNS de fo
 
 ## FACTORY METHODS 
 InetAddress.getLocalHost(); permite obtener la dirección del equipo local.
+
 InetAddress.getByName("Nombre del sitio") permite obtener la direccion del servidor web del sitio.
+
 InetAddress.getAllByName("Nmbre del sitio"); permite obtener un arreglo con las direcciones IP de los servidores web que atienden el sitio.
+
