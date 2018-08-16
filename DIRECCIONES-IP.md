@@ -14,9 +14,19 @@ Estructura arbolar donde el nodo padre o dominio tiene sub-dominios o hijos por 
 La clase InetAddress en Java permite trabajar con direcciones IP y con DNS de forma sencilla. Permite hacer referencia aun equipo en un red. Pero no un intercambio de información.
 
 ## FACTORY METHODS 
+### Metodos esticos
 InetAddress.getLocalHost(); permite obtener la dirección del equipo local.
 
 InetAddress.getByName("Nombre del sitio") permite obtener la direccion del servidor web del sitio.
 
 InetAddress.getAllByName("Nmbre del sitio"); permite obtener un arreglo con las direcciones IP de los servidores web que atienden el sitio.
+### Métodos de instancia
+
+byte[] getAddress(); devuelve un arrego de bytes de la direccion IP. (para transformar de byte a decimal Oxff & byte.
+
+String getHostName(); devuelve el nombre del host.
+
+String getHostAddress(); devuelve el ip del host.
+
+boolean isMulticastAddress();
 
