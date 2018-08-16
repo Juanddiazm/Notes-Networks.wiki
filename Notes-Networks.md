@@ -52,6 +52,8 @@ Gestiona los datos después de pasar por la capa de transferencia. El protocolo 
 
 IP se desarrolló en medio de la guerra fría, dadas las necesidades que tenían los militares de compartir información, requerían un sistema robusto y que permitiera la comunicación entre diferentes equipos de cómputo y que fuera dinámica. IP es capaz de llegar a un punto a través de diversas rutas. TCP se sobrepone en IP para hacer que los paquetes lleguen en el orden que se requiere (dado que IP no cumple con ello).
 
+La identificación de red define a los sistemas que están ubicados en el mismo segmento físico. Maneja un numero entre 0 y 255.
+
 TCP requiere mayor uso de recursos por ello si no es tan relevante el hecho de que se pierdan algunos paquetes o que lleguen en el orden correcto se puede hacer uso de UDP dado que es más rápido. Un ejemplo de esto podría ser reproducción de audio o video (la pérdida o desincronización no afectan mucho la calidad en estos casos).
 
 ## DIRECCIONES DE IP Y NOMBRES DE DOMINIO.
