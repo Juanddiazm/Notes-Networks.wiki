@@ -54,3 +54,17 @@ Se creia que OSI fue planteada por un grupo de burocratas gubernamentales que se
 * Mezcla la capa de red con la de enlace lo cual no es bueno.
 * Muchos de los protocolos creados se desarrollaron dándole solución a una necesidad del momento es decir no hubo planificación a futuro y muchos fueron desarrollados por estudiantes lo que le quita mucho rigor al desarrollo.
 
+# Unidades metricas
+en unidades de memoria se usa en base 2. "B" es un byte una unidad de 8 bits. "b" significa bits.
+
+## Unidades de memoria. (potencias de 2)
+1 KB = 2^10 = 1024 bytes.
+1 MB = 2^20 = 1'048.576 bytes.
+1 GB = 2^30 = 1'073'741.824 bytes.
+1 TB 2^40 = 1'099'511'627.776) bytes.
+
+## Unidades de velocidad.(potencia de 10)
+1 kbps transmite 1000 bits por segundo.
+una red LAN de 10 Mbps opera a 10 000 000 bits/segundo.
+
+KB, MB, GB y TB para 210, 220, 230 y 240 bytes, respectivamente, y los símbolos kbps, Mbps, Gbps y Tbps para 103, 106, 109 y 1012 bits/segundo, respectivamente.
