@@ -123,5 +123,5 @@ B) Crear los flujos.
 C) Enviar al servidor los datos que requiere procesar.
 D) Recibir la respuesta.
 
-
-
+# LA CAPA FÍSICA
+A través de variaciones en la corriente o el voltaje como una funcion simple en el tiempo es posible transmitir señales que se interpretan matematicamente. 
