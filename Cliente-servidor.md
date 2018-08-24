@@ -125,3 +125,24 @@ D) Recibir la respuesta.
 
 # LA CAPA FÍSICA
 A través de variaciones en la corriente o el voltaje como una funcion simple en el tiempo es posible transmitir señales que se interpretan matematicamente. Para esto usamos el analisis de Fourier.
+
+## MEDIOS DE TRANSMISIÓN GUIADOS
+Propósito es transportar bits de una maquina a otra. Cada medio de transmisión tiene características en términos de ancho de banda, retardo, costo y facilidad de instalación y mantenimiento.
+### Medios magneticos
+Una forma común transportar datos es guardando en medios magnéticos la información y luego transportarlos vía medio de transporte. Dado que hoy día se puede guardar muchísima información en estos medios y si el destino al que se lleva no es muy distante obtenemos un  medio de comunicación con una velocidad de transmisión muy elevado bastante económico.
+
+## Par trenzado
+El medio magnético tiene tiempos de retardos muy elevados se miden en minutos y horas.
+El par trenzado es un medio antiguo de transmisión aun usado. Se caracteriza por que su interferencia es mínima debido a que esta trenzado. Se usa para transmisión de señales analógicos y digitales. El ancho de banda depende del ancho del cable y del los kilometros recorridos.
+
+Debido a su adecuado desempeño y bajo costo, los pares
+trenzados se utilizan mucho y es probable que se sigan utilizando durante varios años más.
+
+Full-duplex: Ambas direcciones mismo tiempo, dos carriles.
+Half-duplex: Cualquier dirección una a la vez.
+Simplex: Solo una dirección.
+
+## Cable coaxial
+
+Este cable tiene mejor blindaje y mayor ancho de banda que los pares trenzados sin blindaje, por lo que puede abarcar mayores distancias a velocidades más altas.
+
