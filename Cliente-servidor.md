@@ -99,3 +99,29 @@ Socket (InetAddress direccion, int numeroPuerto) throws IOException;
 Socket(String equipo, int numeroPuerto, inetAddress direccionLocal, int puertoLocal) throws IOException
 
 Socket(InetAddress direccion, int puerto, InetAddress direccionLocal, int puertoLocalPort)throw  IOException
+
+
+## Establecimiento de la conexion
+
+Se debe establecer el puerto del sistema operativo por donde se recibirán los solicitudes, de no hacerse actuara de forma local sin conectarse a la red.
+
+ServerSocket conexionServidor = new ServerSocket(8000);
+
+Socket unSocket = conexionServidor.accept();
+Una vez se enlaza el puerto es posible empezar a escuchar las conexiones usando accept() este devuelve un socket para abrir flujos de lectura o escritura.
+
+## Aplicaciones cliente/servidor usando las clases socket y serversocket
+A)Se establece un ServerSocket con su puerto.
+B)Se usa el metodo accept() para escuchar las solicitudes.
+C)Crear los flujos.
+D)Realizar lo solicitado con el client.
+E)Enviar resultados.
+
+El cliente debe
+A) Crear el socket con la direccion y el puerto.
+B) Crear los flujos.
+C) Enviar al servidor los datos que requiere procesar.
+D) Recibir la respuesta.
+
+
+
