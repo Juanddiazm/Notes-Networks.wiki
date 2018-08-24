@@ -146,3 +146,11 @@ Simplex: Solo una dirección.
 
 Este cable tiene mejor blindaje y mayor ancho de banda que los pares trenzados sin blindaje, por lo que puede abarcar mayores distancias a velocidades más altas.
 
+Gracias a su construcción y blindaje, el cable coaxial tiene una buena combinación de un alto
+ancho de banda y una excelente inmunidad al ruido
+
+## Cable electrico
+
+A través de cables de electricidad se puede realizar transmisión de datos.
+las líneas eléctricas para la comunicación de baja velocidad durante varios años.
+
