@@ -73,3 +73,7 @@ El número de oscilaciones por segundo de una onda es su **frecuencia**, f, y se
 ![](https://iie.fing.edu.uy/proyectos/esopo/wp-content/uploads/sites/3/2016/12/EMM-1024x482.png)
 
 La mayoría de las transmisiones utilizan una banda de frecuencia relativamente estrecha. Concentran sus señales en esta banda estrecha para usar el espectro con eficiencia y obtienen tasas de datos razonables al transmitir con suficiente potencia.
+
+Pero en algunos casos se utiliza una banda ancha, con tres variaciones
+espectro disperso con salto de frecuencia
+espectro disperso de secuencia directa
