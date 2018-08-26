@@ -78,3 +78,16 @@ Pero en algunos casos se utiliza una banda ancha, con tres variaciones
 1. espectro disperso con salto de frecuencia
 2. espectro disperso de secuencia directa
 3. UWB (Banda Ultra-Ancha).
+
+### espectro disperso con salto de frecuencia
+* El transmisor salta de frecuencia en frecuencia cientos de veces por segundo.
+* Ofrece una buena resistencia al desvanecimiento multitrayectoria y a la interferencia de banda estrecha, ya que el receptor no se detendrá en una frecuencia dañada el tiempo suficiente como para detener la comunicación.
+* Bluetooth es un ejemplo.
+### espectro disperso de secuencia directa
+* Utiliza una secuencia de códigos para dispersar los datos sobre una banda de frecuencia ancha.
+* Estas señales pueden recibir distintos códigos, un método conocido como CDMA (Acceso Múltiple por División de Código, del inglés Code Division Multiple Access)
+* CDMA forma la base de las redes de telefonía móvil 3G y también se utiliza en sistemas GPS (Sistema de Posicionamiento Global, del inglés Global Positioning System).
+### UWB (Banda Ultra-Ancha).
+* Envía una serie de pulsos rápidos, los cuales varían sus posiciones para comunicar la información.
+* Tiene el potencial para comunicarse a tasas altas.
+* Puede tolerar una cantidad considerable de interferencia relativamente fuerte que provenga de otras señales de banda estrecha. 
