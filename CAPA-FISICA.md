@@ -64,3 +64,12 @@ cuando lo golpea la luz.
 * A la fibra no le afectan las sobrecargas de energía, la interferencia electromagnética ni los cortes en el suministro de energía ni las sustancias corrosivas en el aire.
 * La fibra es delgada y ligera.
 * La fibra se puede dañar con facilidad si se les dobla demasiado
+* La interfaz de la fibra es mas costosa.
+* Para la comunicación la fibra requiere dos fibras o dos bandas de frecuencia en una fibra.
+
+# TRANSMISIÓN INALÁMBRICA
+## El espectro electromagnético
+El número de oscilaciones por segundo de una onda es su **frecuencia**, f, y se mide en Hz (en honor de Heinrich Hertz). La distancia entre dos máximos (o mínimos) consecutivos se llama **longitud de onda** y se designa en forma universal mediante la letra griega λ (lambda).
+![](https://iie.fing.edu.uy/proyectos/esopo/wp-content/uploads/sites/3/2016/12/EMM-1024x482.png)
+
+La mayoría de las transmisiones utilizan una banda de frecuencia relativamente estrecha. Concentran sus señales en esta banda estrecha para usar el espectro con eficiencia y obtienen tasas de datos razonables al transmitir con suficiente potencia.
