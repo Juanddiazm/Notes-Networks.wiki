@@ -31,3 +31,14 @@ ancho de banda y una excelente inmunidad al ruido
 * La idea es que con el mismo cable conectar se pueda proveer electricidad al periférico y transferir datos.
 * No es sencillo dado que los cables están diseñados para transmitir señales eléctricas, la frecuencia de las señales eléctricas y el cable en si atenúan la señal de datos.Mas aun las propiedades eléctricas del cableado varían de una casa a otra y al encender o apagar un electrodoméstico se crean rebotes de datos y crean ruido.
 * Es práctico enviar por lo menos 100 Mbps a través del cableado eléctrico en el hogar mediante el uso de esquemas de comunicación que resisten las frecuencias dañadas y las ráfagas de errores.
+
+## Fibra óptica
+
+FTTH (Fibra para el Hogar, del inglés Fiber To The Home) posee tres componentes clave: la fuente de luz, el medio de transmisión y el detector.
+El detector genera un pulso eléctrico cuando la luz incide en él. Un pulso de luz indica un 1 y la ausencia el 0.
+En un extremo una fuente de luz en la otra un detector.
+La fibra óptica cuenta con un principio físico a su favor que es la refracción que hace que los pulsos de luz reboten a través del cable.
+
+**fibra multimodal**:Rebotan los pulsos de luz.
+**Fibra monomodo**:La luz se propaga solo en linea recta.
+
