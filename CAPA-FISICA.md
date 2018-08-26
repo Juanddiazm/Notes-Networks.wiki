@@ -27,5 +27,5 @@ ancho de banda y una excelente inmunidad al ruido
 ## Cable electrico
 
 A través de cables de electricidad se puede realizar transmisión de datos.
-las líneas eléctricas para la comunicación de baja velocidad durante varios años.
-
+Las líneas eléctricas para la comunicación de baja velocidad se usa desde hace ya varios años.
+La idea es que con el mismo cable conectar se pueda proveer electricidad al periferico y transferir datos.
