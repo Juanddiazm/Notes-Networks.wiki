@@ -111,3 +111,5 @@ El ejército se comunica en las bandas HF y VHF.
 
 ## Transmisión por microondas
 
+Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un
+haz estrecho. (TV por satélite).
