@@ -42,4 +42,4 @@ La fibra óptica cuenta con un principio físico a su favor que es la refracció
 **fibra multimodal**:Rebotan los pulsos de luz.
 
 **Fibra monomodo**:La luz se propaga solo en linea recta.
-
+![](https://www.monografias.com/trabajos108/transmision-fibra-optica/Diapositiva13.png)
