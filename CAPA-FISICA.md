@@ -75,5 +75,6 @@ El número de oscilaciones por segundo de una onda es su **frecuencia**, f, y se
 La mayoría de las transmisiones utilizan una banda de frecuencia relativamente estrecha. Concentran sus señales en esta banda estrecha para usar el espectro con eficiencia y obtienen tasas de datos razonables al transmitir con suficiente potencia.
 
 Pero en algunos casos se utiliza una banda ancha, con tres variaciones
-espectro disperso con salto de frecuencia
-espectro disperso de secuencia directa
+1. espectro disperso con salto de frecuencia
+2. espectro disperso de secuencia directa
+3. UWB (Banda Ultra-Ancha).
