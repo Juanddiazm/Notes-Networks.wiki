@@ -43,3 +43,21 @@ La fibra óptica cuenta con un principio físico a su favor que es la refracció
 
 **Fibra monomodo**:La luz se propaga solo en linea recta.
 ![](https://www.monografias.com/trabajos108/transmision-fibra-optica/Diapositiva13.png)
+
+Se utilizan dos tipos de fuentes de luz para producir las señales: LED y láseres semiconductores.
+Para optimizar la longitud de onda se usan interferometros:
+## Fabry-Perot
+
+![](http://hyperphysics.phy-astr.gsu.edu/hbase/phyopt/imgpho/fp.png)
+
+## Mach-Zehnder
+
+![](https://i.stack.imgur.com/xQf5X.jpg)
+
+El extremo receptor de una fibra óptica consiste en un fotodiodo, el cual emite un pulso eléctrico
+cuando lo golpea la luz.
+
+# Comparación entre la fibra óptica y el alambre de cobre
+
+LA fibra puede manejar anchos de banda mucho mayores que el cobre.
+Necesitan menos repetidores(cada 50 km en redes extensas).
