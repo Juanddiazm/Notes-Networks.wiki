@@ -113,3 +113,6 @@ El ejército se comunica en las bandas HF y VHF.
 
 Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un
 haz estrecho. (TV por satélite).
+A diferencia de las ondas de radio a frecuencias más bajas, las microondas no pueden atravesar bien los edificios.
+
+En resumen, la comunicación por microondas se utiliza tanto para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión y otros usos, que ha provocado una escasez de espectro
