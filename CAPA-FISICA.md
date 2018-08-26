@@ -8,7 +8,7 @@ Una forma común transportar datos es guardando en medios magnéticos la informa
 
 ## Par trenzado
 El medio magnético tiene tiempos de retardos muy elevados se miden en minutos y horas.
-El par trenzado es un medio antiguo de transmisión aun usado. Se caracteriza por que su interferencia es mínima debido a que esta trenzado. Se usa para transmisión de señales analógicos y digitales. El ancho de banda depende del ancho del cable y del los kilometros recorridos.
+El par trenzado es un medio antiguo de transmisión aun usado. Se caracteriza por que su interferencia es mínima debido a que esta trenzado. Se usa para transmisión de señales analógicos y digitales. El ancho de banda depende del ancho del cable y del los kilómetros recorridos.
 
 
 
@@ -107,4 +107,4 @@ Por esta razón, es común que los gobiernos regulen estrictamente el uso de los
 
 La difusión de radio AM utiliza la banda MF.
 El ejército se comunica en las bandas HF y VHF.
-![] (https://slideplayer.es/5432402/17/images/39/Transmisi%C3%B3n+de+radio+%28a%29+En+las+bandas+VLF%2C+LF+y+MF%2C+las+ondas+de+radio+siguen+la+curvatura+de+la+tierra..jpg)
+![](https://slideplayer.es/5432402/17/images/39/Transmisi%C3%B3n+de+radio+%28a%29+En+las+bandas+VLF%2C+LF+y+MF%2C+las+ondas+de+radio+siguen+la+curvatura+de+la+tierra..jpg)
