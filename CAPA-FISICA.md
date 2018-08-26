@@ -59,5 +59,6 @@ cuando lo golpea la luz.
 
 # Comparación entre la fibra óptica y el alambre de cobre
 
-LA fibra puede manejar anchos de banda mucho mayores que el cobre.
-Necesitan menos repetidores(cada 50 km en redes extensas).
+* La fibra puede manejar anchos de banda mucho mayores que el cobre.
+* Necesitan menos repetidores(cada 50 km en redes extensas).
+* No le afectan las sobrecargas de energía, la interferencia electromagnética ni los cortes en el suministro de energía ni las sustancias corrosivas en el aire.
