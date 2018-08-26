@@ -91,4 +91,14 @@ Pero en algunos casos se utiliza una banda ancha, con tres variaciones
 * Envía una serie de pulsos rápidos, los cuales varían sus posiciones para comunicar la información.
 * Tiene el potencial para comunicarse a tasas altas.
 * Puede tolerar una cantidad considerable de interferencia relativamente fuerte que provenga de otras señales de banda estrecha. 
+## Radiotransmisión
+Son fáciles de generar, pueden recorrer distancias largas y penetrar edificios con facilidad.
+Algunas veces las ondas de radio pueden ser omnidireccionales.
 
+Las propiedades de las ondas de radio dependen de la frecuencia. A bajas frecuencias, las ondas de radio cruzan bien los obstáculos, pero la potencia se reduce drásticamente a medida que se aleja de la fuente.
+
+A frecuencias altas, las ondas de radio tienden a viajar en línea recta y rebotan en los obstáculos.
+
+Este comportamiento indica que las ondas de radio pueden recorrer grandes distancias y, en consecuencia, la interferencia entre usuarios es un problema.
+
+Por esta razón, es común que los gobiernos regulen estrictamente el uso de los radiotransmisores.
