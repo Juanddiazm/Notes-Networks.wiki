@@ -133,3 +133,8 @@ de los televisores, grabadoras de video y estéreos utilizan comunicación infra
 
 ## Transmisión por ondas de luz
 La señalización óptica mediante láser es de naturaleza unidireccional, por lo que cada extremo necesita su propio láser y su propio fotodetector. Este esquema ofrece un ancho de banda muy alto a un costo muy bajo, además de ser relativamente seguro debido a que es difícil intervenir un haz tan estrecho.
+
+Relativamente fácil de instalar
+
+![](https://www.monografias.com/trabajos12/reina/Image754.jpg)
+
