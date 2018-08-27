@@ -111,8 +111,18 @@ El ejército se comunica en las bandas HF y VHF.
 
 ## Transmisión por microondas
 
-Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un
-haz estrecho. (TV por satélite).
-A diferencia de las ondas de radio a frecuencias más bajas, las microondas no pueden atravesar bien los edificios.
+* Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un haz estrecho. (TV por satélite).
+* A diferencia de las ondas de radio a frecuencias más bajas, las microondas no pueden atravesar bien los edificios.
 
-En resumen, la comunicación por microondas se utiliza tanto para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión y otros usos, que ha provocado una escasez de espectro
+* En resumen, la comunicación por microondas se utiliza tanto para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión y otros usos, que ha provocado una escasez de espectro.
+
+* Las microondas son también relativamente económicas.
+
+## Las políticas del espectro electromagnético
+
+Para evitar el caos total, existen acuerdos nacionales e internacionales en cuanto a quién puede usar ciertas frecuencias.
+Incluso cuando se haya asignado una parte del espectro para cierto uso se debe determinar qué empresa portadora puede utilizar qué frecuencias.
+
+En la actualidad no se asignan frecuencias en lo absoluto. En vez de ello hay que dejar que todos transmitan a voluntad, pero que regulen la potencia utilizada de modo que las estaciones tengan un rango tan corto que no interfieran entre sí.
+
+## Transmisión infrarroja
