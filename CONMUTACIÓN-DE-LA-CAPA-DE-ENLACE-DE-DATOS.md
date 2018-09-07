@@ -7,7 +7,8 @@ Enlace punto a punto: entre un receptor y un emisor.(unicasting)
 **Enlace de datos:** Interfaz entre los bits que aporta la capa de transporte, constituye estos datos en algo mas conciso, arma las tramas. Se garantiza que el orden en que se envían los datos sea el orden de llegada. Ademas regula el flujo de datos, es decir que el emisor emita a una frecuencia determinada, y el recepto recibe a una frecuencia diferente, la capa de red trata de sincronizar esta frecuencia. Esto se reduce a 1) Entramado, 2) Control de errores, 3)Control de flujos.
 
 Existen 4 tipos de algoritmos para el entramado de red.
-1) Conteo de bytes
+1) Conteo de bytes: Se tienen banderas que me definen cuantos bits siguen a la derecha de este bit.
+
 
 Dos redes LAN separadas tienen el doble de la capacidad de una sola LAN. Para que se mantenga se debe evitar enviar trafico a los puertos en los que no se necesita. Este comportamiento evita que la LAN se obstruya dado que los switch deciden cuando enviar o no información.
 
