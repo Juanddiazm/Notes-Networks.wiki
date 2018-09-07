@@ -31,8 +31,11 @@ El algoritmo de árbol de expansión permite tratar una red en forma de grafo co
 Para ello, lo que se hace es establecer un nodo como raíz, e ignorar alguno de los arcos del grafo, de manera que el resultado tenga forma de árbol. Además de impedir bucles, el algoritmo de árbol de expansión también permite obtener las rutas mínimas entre nodos de la red.
 
 El algoritmo es el siguiente:
+
 **1.** Escoger un puente como raíz del árbol ficticio
-**2. **Para cada puerto de cada puente, calcular el coste de llegar desde él hasta el puente raíz
+
+**2.** Para cada puerto de cada puente, calcular el coste de llegar desde él hasta el puente raíz
+
 **3.** Para cada subred, establecer como puerto designado el más cercano al puente raíz (el que tiene
 el puerto de menor coste)
 
