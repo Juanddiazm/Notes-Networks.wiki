@@ -42,5 +42,7 @@ el puerto de menor coste)
 Una vez completado el proceso, el reenvío de tráfico deberá hacerse únicamente a través de los puertos
 designados. De esta manera, se asegura que no habrá bucles. 
 
+## Repetidores, hubs, puentes, switches, enrutadores y puertas de enlace (gateways)
 
+https://www.monografias.com/docs110/internetworking/image022.png
 
